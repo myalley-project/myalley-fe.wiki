@@ -77,8 +77,8 @@
 
 <h1> 📚 Ground Rule </h1>
        <ul>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/My-Alley-%ED%8C%80-%EB%AC%B8%ED%99%94">팀문화</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/Git-Commit-Message-Convention">Git Commit Message Convention</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-fe/wiki/My-Alley-%ED%8C%80-%EB%AC%B8%ED%99%94">팀문화</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-fe/wiki/Git-Commit-Message-Convention">Git Commit Message Convention</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/%EB%94%94%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%B1%84%EB%84%90-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C">디스코드 팀 서버 채널 이용 가이드</a></li>
        </ul>
   </details>
