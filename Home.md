@@ -1,1 +1,22 @@
-Welcome to the myalley-fe wiki!
+✅ My Alley ✅ 위키에 오신 것을 환영합니다!
+
+
+전시회 정보를 한 눈에! 관람객 리뷰와 관람 메이트도 찾아보세요! 
+
+
+이용에 불편함이 있으시거나 궁금한 점이 있으시면 아래의 링크로 문의를 남겨주세요!😃
+
+
+[문의하기](https://docs.google.com/forms/d/1UX8MuID74mg9afbzWdIfKU1CagQMA_FoXoDqvORx50w/)  
+
+***
+
+
+## 팀원 👨‍👨‍👧‍👧👨‍👨‍👧‍👧
+
+
+|                                                              P.O & Backend                                                               |                                                              P.O & Backend                                                               |                                                                 Backend                                                                  |                                                                 DevOps                                                                  |                                                                Frontend                                                                 |                                                                Frontend                                                                 |                                                                Frontend                                                                 |                                                                Designer                                                                 |
+|:----------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
+| <img src="https://user-images.githubusercontent.com/61264510/218923719-2cc42708-4a7f-45ca-ae1f-7ca55c2374ef.png" width=300px alt="채화담"/> | <img src="https://user-images.githubusercontent.com/61264510/218924432-b4a40035-b349-435a-9c08-e03d22595b12.png" width=300px alt="최영은"/> | <img src="https://user-images.githubusercontent.com/61264510/218963828-7c7b8846-50d7-440d-92c2-7ed0fbe3665e.png" width=300px alt="한영진"/> | <img src="https://user-images.githubusercontent.com/61264510/218924300-122a7947-6b8e-45d6-86db-6a528d56ee18.png" width=300px alt="유근수"> | <img src="https://user-images.githubusercontent.com/61264510/218923880-6530c1a1-4750-4a8c-9be1-647089c6c154.png" width=300px alt="김동규"> | <img src="https://user-images.githubusercontent.com/61264510/220117269-9ca3a740-5483-4c26-83f1-3fe2aa3f957b.png" width=300px alt="박예선"> | <img src="https://user-images.githubusercontent.com/61264510/218923524-db65f345-f5a5-4c6d-a00c-052b97d7f822.png" width=300px alt="유나영"> | <img src="https://user-images.githubusercontent.com/61264510/220028908-6f970522-b359-4c90-a91c-eb8629224708.png" width=300px alt="김진아"> |
+|                                                     [채화담](https://github.com/Damm06)                                                     |                                                 [최영은](https://github.com/Choi-Young-Eun)                                                 |                                                    [한영진](https://github.com/Ojin0104)                                                    |                                                  [유근수](https://github.com/linusdamyo)                                                   |                                                   [김동규](https://github.com/caffesale)                                                   |                                                   [박예선](https://github.com/YesunPark)                                                   |                                                   [유나영](https://github.com/gandy818)                                                    |                                         [김진아](https://www.behance.net/valuedefault/appreciated)                                         |
+
